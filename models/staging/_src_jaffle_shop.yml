@@ -1,6 +1,5 @@
 sources:
   - name: jaffle_shop
-    database: dev
     schema: jaffle_shop
     tables:
       - name: customers
